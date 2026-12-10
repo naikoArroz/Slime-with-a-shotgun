@@ -32,6 +32,8 @@
     {"id":{"name":"functions","path":"scripts/functions/functions.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
     {"id":{"name":"spr_startbutton","path":"sprites/spr_startbutton/spr_startbutton.yy",},},
+    {"id":{"name":"spr_wallplaceholder","path":"sprites/spr_wallplaceholder/spr_wallplaceholder.yy",},},
+    {"id":{"name":"spr_weapon","path":"sprites/spr_weapon/spr_weapon.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

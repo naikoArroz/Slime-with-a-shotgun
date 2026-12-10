@@ -13,3 +13,6 @@ idk if these last 2 would be good, it is supposed to be overexagerated, not to g
 
 11 AM - 10/12/26
 im going to do a shooter-platformer game where the knockback is the only way of jumping
+
+1:51PM - 10/12 
+gotta add dash

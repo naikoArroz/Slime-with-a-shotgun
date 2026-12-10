@@ -1,15 +1,22 @@
 var _right = keyboard_check(vk_right) or keyboard_check(ord("D"))
 var _left = keyboard_check(vk_left) or keyboard_check(ord("A"))
 
+var _dir = point_direction(x,y, mouse_x, mouse_y)
 
+if _dir > 90 && _dir < 270{
+	pd = 1
+}else{
+	pd = -1	
+}
+image_xscale = pd
 force = inforce  + (inforce * (shootcount * 0.33))
 if force > maxforce {
 	force = maxforce	
 }
-if mouse_check_button_pressed(mb_left)
+if mouse_check_button_pressed(mb_left) && shoots < 2
 {
+	shoots++
 	shootcount++
-	var _dir = point_direction(x,y, mouse_x, mouse_y)
 	
 	impy -= lengthdir_y(force, _dir)
 	impx -= lengthdir_x(force, _dir)
@@ -25,14 +32,16 @@ if place_meeting(x + xspd, y, obj_wall)
 	{
 		x += sign(xspd)	
 	}
+	shoots = 0
 	xspd = 0
 }
 if place_meeting(x, y + yspd, obj_wall)
 {
 	while (!place_meeting(x, y + sign(yspd), obj_wall)	)
 	{
-		y += sign(yspd)	
+		y += sign(yspd)
 	}
+	shoots = 0
 	yspd = 0
 }
 
