@@ -1,0 +1,9 @@
+xspd = 0
+yspd = 0
+force = 4
+inforce = 4
+spd = 4
+impx = 0
+impy = 0
+grav = 3
+shootcount = 0

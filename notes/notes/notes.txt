@@ -10,3 +10,6 @@ bullet hell game where the bullet rate is exagerated (enemy spawn rate too), may
 platformer where the dash has levels, first = small, second = small-normal, third = normal, fourth = normal-large, fifth = large, sixth and beyond = large++
 /\ same idea but with jumps (and it resets)
 idk if these last 2 would be good, it is supposed to be overexagerated, not to get more exagerated while u play, anyways back to the ideas 
+
+11 AM - 10/12/26
+im going to do a shooter-platformer game where the knockback is the only way of jumping
