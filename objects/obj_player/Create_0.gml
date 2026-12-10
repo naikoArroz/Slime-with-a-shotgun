@@ -1,9 +1,10 @@
 xspd = 0
 yspd = 0
-force = 4
-inforce = 4
+force = 15
+inforce = 15
+maxforce = 50
 spd = 4
 impx = 0
 impy = 0
-grav = 3
+grav = 8
 shootcount = 0

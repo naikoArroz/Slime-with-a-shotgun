@@ -26,6 +26,7 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_startbutton","path":"objects/obj_startbutton/obj_startbutton.yy",},},
     {"id":{"name":"obj_transition","path":"objects/obj_transition/obj_transition.yy",},},
+    {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
     {"id":{"name":"rm","path":"rooms/rm/rm.yy",},},
     {"id":{"name":"rmmenu","path":"rooms/rmmenu/rmmenu.yy",},},
     {"id":{"name":"functions","path":"scripts/functions/functions.yy",},},
