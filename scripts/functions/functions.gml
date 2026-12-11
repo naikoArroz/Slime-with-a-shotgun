@@ -6,3 +6,40 @@ function hovering() {
 		return true	
 	}
 }
+
+function createparticle(arg1, arg2, arg3, arg4, arg5) {
+	
+	var particle = part_type_create()
+	var color1 = arg1
+	var color2 = arg2
+	var pr1 = arg3
+	var pr2 = arg4
+	
+	part_type_sprite(particle, arg5, false, true, false)
+	part_type_scale(particle, 0.5, 0.5)
+	part_type_size(particle, 0.75, 1, -0.02, 0.1)
+	part_type_color2(particle, color1, color2)
+	part_type_alpha2(particle, 1, 0.8)
+	part_type_speed(particle, 3, 5, -0.1, 0)
+	part_type_direction(particle, 0, 359, 0, 0)
+	part_type_life(particle, pr1, pr2)
+	
+}
+
+function burst(arg1, arg2, arg3=10, arg4, arg5, arg6) {
+		
+	var myX = arg1 //x
+	var myY = arg2 //y
+	var regionSize = arg3 //size
+	var part1 = arg4 //first particle
+	var part2 = arg5 //second particle (can repeat if i dont have a second one)
+	var emm1 = arg6 //emmiter
+	
+	with (obj_particlehandler) {
+		part_emitter_region(ps, emm1, myX-regionSize, myX+regionSize, myY-regionSize, myY+regionSize, ps_shape_ellipse, ps_distr_gaussian)	
+		part_emitter_burst(ps, emm1, part1, irandom_range(5,10))
+		part_emitter_burst(ps, emm1, part2, irandom_range(2,5))
+	
+	}
+	
+}

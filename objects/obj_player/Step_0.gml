@@ -9,17 +9,30 @@ if _dir > 90 && _dir < 270{
 	pd = 1	
 }
 image_xscale = pd
-force = inforce  + (inforce * (shootcount * 0.33))
+
+force = inforce  + (inforce * (shootcount * 0.125))
+
 if force > maxforce {
 	force = maxforce	
 }
+
 if mouse_check_button_pressed(mb_left) && shoots < 2
 {
 	shoots++
 	shootcount++
-	
+	var _shot = instance_create_depth(x,y, depth, obj_bullet)
+	_shot.dir = _dir
+	_shot.spd = 4 + ( 2 * (shootcount * 0.1))
 	impy -= lengthdir_y(force, _dir)
 	impx -= lengthdir_x(force, _dir)
+}
+
+if instance_exists(obj_shootcountdivide)
+{
+	if place_meeting(x,y, obj_shootcountdivide)
+	{
+		shootcount = 12
+	}
 }
 
 
