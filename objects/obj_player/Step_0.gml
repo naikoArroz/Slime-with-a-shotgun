@@ -4,9 +4,9 @@ var _left = keyboard_check(vk_left) or keyboard_check(ord("A"))
 var _dir = point_direction(x,y, mouse_x, mouse_y)
 
 if _dir > 90 && _dir < 270{
-	pd = 1
+	pd = -1
 }else{
-	pd = -1	
+	pd = 1	
 }
 image_xscale = pd
 force = inforce  + (inforce * (shootcount * 0.33))
@@ -23,7 +23,7 @@ if mouse_check_button_pressed(mb_left) && shoots < 2
 }
 
 
-xspd = ((_right - _left) * spd) + ( impx / 2.5 )
+xspd = ((_right - _left) * spd) + ( impx / 1.5 )
 yspd = (impy/1.2) + grav
 
 if place_meeting(x + xspd, y, obj_wall)
