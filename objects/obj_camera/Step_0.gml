@@ -1,4 +1,4 @@
-
+ 
 if (instance_exists(obj_player)) {
 	
     var target_x = obj_player.x - (cam_width / 2)

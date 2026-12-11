@@ -54,8 +54,31 @@ if place_meeting(x, y + yspd, obj_wall)
 	{
 		y += sign(yspd)
 	}
+	onair = false
 	shoots = 0
 	yspd = 0
+}else{
+	onair = true	
+}
+
+if onair {
+	if yspd > 0
+	{
+	sprite_index = spr_player_fall	
+	if image_index = 2{
+		image_speed = 0	
+	}
+	}
+}
+if sprite_index != spr_player_fall {
+	image_speed = 1	
+}
+if xspd != 0 && !onair{
+	sprite_index = spr_player_walk
+}
+if xspd = 0 && yspd = 0
+{
+	sprite_index = spr_player_idle 	
 }
 
 x += xspd 
