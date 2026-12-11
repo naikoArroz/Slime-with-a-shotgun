@@ -11,3 +11,4 @@ shootcount = 0
 shoots = 0
 pd = 1 // pd = playerdir 1 = right -1 = left
 dead = false
+depth = -3000

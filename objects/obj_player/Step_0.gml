@@ -47,20 +47,26 @@ if place_meeting(x + xspd, y, obj_wall)
 	}
 	shoots = 0
 	xspd = 0
+	impx = 0
 }
+x += xspd 
+
 if place_meeting(x, y + yspd, obj_wall)
 {
 	while (!place_meeting(x, y + sign(yspd), obj_wall)	)
 	{
 		y += sign(yspd)
 	}
-	onair = false
-	shoots = 0
+	if (yspd > 0) {
+		onair = false
+		shoots = 0
+	}	
 	yspd = 0
+	impy = 0
 }else{
 	onair = true	
 }
-
+y += yspd
 if onair {
 	if yspd > 0
 	{
@@ -80,9 +86,6 @@ if xspd = 0 && yspd = 0
 {
 	sprite_index = spr_player_idle 	
 }
-
-x += xspd 
-y += yspd
 
 impx = lerp(impx, 0, 0.15)
 impy = lerp(impy, 0, 0.15)

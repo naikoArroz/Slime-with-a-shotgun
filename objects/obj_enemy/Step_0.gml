@@ -6,4 +6,12 @@ switch(state)
 	
 	
 	break
+	
+	case "walk":
+	
+	break
+	
+	case "chase": 
+	
+	break
 }
