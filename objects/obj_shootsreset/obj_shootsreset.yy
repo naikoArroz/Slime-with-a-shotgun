@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_shreset",
+    "path":"sprites/spr_shreset/spr_shreset.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

@@ -43,3 +43,13 @@ function burst(arg1, arg2, arg3=10, arg4, arg5, arg6) {
 	}
 	
 }
+
+function createanimatedvfx(_spr, _x,_y, _xscl=1, _yscl=1, _ang=0, _alph=1, _depth=depth-1)
+{
+	var _vfx = instance_create_depth(_x, _y, _depth, obj_animatedvfx)
+	_vfx.image_xscale = _xscl
+	_vfx.image_yscale = _yscl
+	_vfx.image_angle = _ang 
+	_vfx.sprite_index = _spr 
+	_vfx.image_alpha = _alph
+}

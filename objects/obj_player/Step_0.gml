@@ -86,6 +86,16 @@ if xspd = 0 && yspd = 0
 {
 	sprite_index = spr_player_idle 	
 }
+if instance_exists(obj_kilwall)
+{
+	if place_meeting(x,y, obj_kilwall){
+		dead = true
+	}
+}
+if dead {
+	createanimatedvfx(spr_player_death,x,y)
+	instance_destroy(self)	
+}
 
 impx = lerp(impx, 0, 0.15)
 impy = lerp(impy, 0, 0.15)
