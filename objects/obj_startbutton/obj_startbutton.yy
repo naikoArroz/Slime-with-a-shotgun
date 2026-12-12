@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_startbutton",
-    "path":"sprites/spr_startbutton/spr_startbutton.yy",
+    "name":"spr_startbutton_old",
+    "path":"sprites/spr_startbutton_old/spr_startbutton_old.yy",
   },
   "spriteMaskId":null,
   "visible":true,

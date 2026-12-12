@@ -40,6 +40,7 @@
     {"id":{"name":"rmmenu","path":"rooms/rmmenu/rmmenu.yy",},},
     {"id":{"name":"functions","path":"scripts/functions/functions.yy",},},
     {"id":{"name":"wave","path":"scripts/wave/wave.yy",},},
+    {"id":{"name":"spr_checkersmenu","path":"sprites/spr_checkersmenu/spr_checkersmenu.yy",},},
     {"id":{"name":"spr_part_collect","path":"sprites/spr_part_collect/spr_part_collect.yy",},},
     {"id":{"name":"spr_part_hit","path":"sprites/spr_part_hit/spr_part_hit.yy",},},
     {"id":{"name":"spr_part_playerdam","path":"sprites/spr_part_playerdam/spr_part_playerdam.yy",},},
@@ -51,7 +52,7 @@
     {"id":{"name":"spr_player_walk","path":"sprites/spr_player_walk/spr_player_walk.yy",},},
     {"id":{"name":"spr_screset","path":"sprites/spr_screset/spr_screset.yy",},},
     {"id":{"name":"spr_shreset","path":"sprites/spr_shreset/spr_shreset.yy",},},
-    {"id":{"name":"spr_startbutton","path":"sprites/spr_startbutton/spr_startbutton.yy",},},
+    {"id":{"name":"spr_startbutton_old","path":"sprites/spr_startbutton_old/spr_startbutton_old.yy",},},
     {"id":{"name":"spr_transition","path":"sprites/spr_transition/spr_transition.yy",},},
     {"id":{"name":"spr_ts","path":"sprites/spr_ts/spr_ts.yy",},},
     {"id":{"name":"spr_wallplaceholder","path":"sprites/spr_wallplaceholder/spr_wallplaceholder.yy",},},
@@ -61,8 +62,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm","path":"rooms/rm/rm.yy",},},
     {"roomId":{"name":"rmmenu","path":"rooms/rmmenu/rmmenu.yy",},},
+    {"roomId":{"name":"rm","path":"rooms/rm/rm.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

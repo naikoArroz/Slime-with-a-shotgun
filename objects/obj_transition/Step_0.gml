@@ -5,6 +5,12 @@ if image_index <= 1 {
 	}
 	
 }
-x = camera_get_view_x(0) + (camera_get_view_width(0) / 2)
-y = camera_get_view_y(0) + (camera_get_view_height(0) / 2)
- 
+if instance_exists(obj_camera)
+{
+	var _cam = obj_camera.camera
+	x = camera_get_view_x(_cam) + (camera_get_view_width(_cam) /2)
+	y = camera_get_view_y(_cam) + (camera_get_view_height(_cam) / 2)
+}else{
+	x = room_width/2
+	y = room_height/2
+}

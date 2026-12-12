@@ -1,2 +1,2 @@
 trm = room 
-//gotta do the transition sprite
+depth = -99999

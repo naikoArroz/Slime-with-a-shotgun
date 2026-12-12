@@ -12,10 +12,11 @@ view_enabled = true;
 view_visible[0] = true;
 view_set_camera(0, camera);
 
-depth = -99999
+depth = -99995
 
 if instance_exists(obj_player){
 	shoots = obj_player.shoots
 	maxforce = obj_player.maxforce
 	force = obj_player.force
 }
+
