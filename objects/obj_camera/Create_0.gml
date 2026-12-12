@@ -19,4 +19,19 @@ if instance_exists(obj_player){
 	maxforce = obj_player.maxforce
 	force = obj_player.force
 }
+target_x = 0
+target_y = 0
 
+smooth_x = 0
+smooth_y = 0
+
+xshake = 0
+yshake = 0
+xshakedir = 0
+yshakedir = 0
+xshakedirspd = 20
+yshakedirspd = 20
+xshakeamount = 0
+yshakeamount = 0
+xshakeamountspd = 0.25
+yshakeamountspd = 0.25

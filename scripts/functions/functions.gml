@@ -54,3 +54,10 @@ function createanimatedvfx(_spr, _x,_y, _xscl=1, _yscl=1, _ang=0, _alph=1, _dept
 	_vfx.sprite_index = _spr 
 	_vfx.image_alpha = _alph
 }
+function screenshake(_amt)
+{
+	with obj_camera {
+		xshakeamount = _amt
+		yshakeamount = _amt
+	}	
+}

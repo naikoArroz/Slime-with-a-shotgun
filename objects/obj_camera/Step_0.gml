@@ -3,18 +3,57 @@ if (instance_exists(obj_player)) {
 	
     var target_x = obj_player.x - (cam_width / 2)
     var target_y = obj_player.y - (cam_height / 2)
-    
+	y = target_y 
+	x = target_x
+}else{
+	var target_x = x 
+	var target_y = y
+}
     target_x = clamp(target_x, 0, room_width - cam_width)
     target_y = clamp(target_y, 0, room_height - cam_height)
 
 	var cur_x = camera_get_view_x(camera)
     var cur_y = camera_get_view_y(camera)
     
-    var smooth_x = lerp(cur_x, target_x, 0.2)
-    var smooth_y = lerp(cur_y, target_y, 0.2)
+   smooth_x = lerp(cur_x, target_x, 0.2)
+    smooth_y = lerp(cur_y, target_y, 0.2)
     
-	camera_set_view_pos(camera, smooth_x, smooth_y)
-}
+	if xshakeamount > 0
+	{
+		xshakedir += xshakedirspd * irandom_range(0, 8)	
+		xshakeamount -= xshakeamountspd
+	} else {
+		xshakeamount = 0
+		xshakedir = 0
+	}
+	xshake = dsin(xshakedir) * xshakeamount
+	
+	if yshakeamount > 0
+	{
+		yshakedir += yshakedirspd * irandom_range(0, 8)	
+		yshakeamount -= yshakeamountspd
+	} else {
+		yshakeamount = 0
+		yshakedir = 0
+	}
+	yshake = dsin(yshakedir) * yshakeamount
+	
+	var _smt_x = smooth_x
+	var _smt_y = smooth_y
+	
+	_smt_x -= xshake
+	_smt_y -= yshake 
+	
+	var smooth_shake_x = clamp(_smt_x, 0, smooth_x)
+	var smooth_shake_y = clamp(_smt_y, 0, smooth_y)
+	
+	if xshakeamount != 0 && yshakeamount != 0
+	{
+		camera_set_view_pos(camera, smooth_shake_x, smooth_shake_y)	
+	}else{
+		camera_set_view_pos(camera, smooth_x, smooth_y)
+	}
+
 
 if instance_exists(obj_player){
 	shoots = obj_player.shoots
