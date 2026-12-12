@@ -3,7 +3,7 @@ if instance_exists(obj_player)
 {
 	if place_meeting(x,y, obj_player)
 	{
-		obj_player.shootcount = 12
+		obj_player.shootcount = 8
 		instance_destroy(self)	
 	}
-}
+} 

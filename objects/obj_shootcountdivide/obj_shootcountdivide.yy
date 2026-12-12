@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_scdivide",
+    "path":"sprites/spr_scdivide/spr_scdivide.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
