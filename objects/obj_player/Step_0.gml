@@ -15,9 +15,10 @@ force = inforce  + (inforce * (shootcount * 0.125))
 if force > maxforce {
 	force = maxforce	
 }
-
-if mouse_check_button_pressed(mb_left) && shoots < 2
+var _ph = obj_particlehandler
+if mouse_check_button_pressed(mb_left) && shoots < maxshoots
 {
+	burst(x,y, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 2, 1)
 	shoots++
 	shootcount++
 	var _shot = instance_create_depth(x,y, depth, obj_bullet)
@@ -26,7 +27,16 @@ if mouse_check_button_pressed(mb_left) && shoots < 2
 	impy -= lengthdir_y(force, _dir)
 	impx -= lengthdir_x(force, _dir)
 }
-
+if mouse_check_button_pressed(mb_right) && shoots < maxshoots
+{
+	shoots += 0.5
+	shootcount++
+	var _shot = instance_create_depth(x,y,depth,obj_bullet)
+	_shot.dir = _dir
+	_shot.spd = 4 + (1.5 * ( shootcount * 0.1))
+	impy -= lengthdir_y(force/2, _dir)
+	impx -= lengthdir_x(force/2, _dir)
+}
 if instance_exists(obj_shootcountdivide)
 {
 	if place_meeting(x,y, obj_shootcountdivide)
@@ -90,10 +100,12 @@ if instance_exists(obj_kilwall)
 {
 	if place_meeting(x,y, obj_kilwall){
 		dead = true
-	}
+	} 
 }
 if dead {
 	createanimatedvfx(spr_player_death,x,y)
+
+	burst(x,y,8,  obj_particlehandler.pDeath,  obj_particlehandler.pDeath, obj_particlehandler.eDeath)
 	instance_destroy(self)	
 }
 

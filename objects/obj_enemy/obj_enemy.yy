@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_player_walk",
+    "path":"sprites/spr_player_walk/spr_player_walk.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

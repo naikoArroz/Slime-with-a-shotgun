@@ -3,5 +3,5 @@ y += lengthdir_y(spd, dir )
 
 if place_meeting(x,y, obj_wall)
 {
-	instance_destroy(self)	
+	instance_destroy(id)	
 }

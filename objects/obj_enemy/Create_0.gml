@@ -1,3 +1,11 @@
 life = 3
 state = "normal" //normal (static), walk (idk just walk in a random direction), chase(go towards the player) and maybe attack
-spd = 3 
+spd = 2
+maxwalk = 60
+normaltimer = 0
+walktimer = 0
+side = 1
+xspd = 0
+maxnormal = 60
+maxsight = 128
+chase = false
