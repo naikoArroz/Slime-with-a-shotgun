@@ -4,8 +4,7 @@ if global.pause {
 }else{
 	image_speed = 1	
 }
-//MAKE DA ENEMYY!
-//this game needs to have ATLEAST 11 screens (cranked to 11 ref lol)
+
 var _pm = instance_place(x,y, obj_bullet)
 if _pm
 {
@@ -45,7 +44,7 @@ if chase = true
 switch(state)
 {
 	case "normal":
-		//idle
+		
 		normaltimer++
 		sprite_index = spr_enemy_idle
 		if normaltimer > maxnormal
@@ -112,7 +111,6 @@ switch(state)
 				x+= xspd 
 			}else{
 				xspd = 0
-				//x += side
 			}
 			if !chase {
 				maxsight = 128

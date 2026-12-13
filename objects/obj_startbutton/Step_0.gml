@@ -15,8 +15,8 @@ if hovering() {
 	if mouse_check_button_released(mb_left) && !instance_exists(obj_transition)
 	{
 		var _tr = instance_create_depth(x,y, depth-999, obj_transition)
-		_tr.trm = rm
-		// do the btn function	
+		_tr.trm = global.savedroom
+		
 	}
 	
 }else{
@@ -24,4 +24,3 @@ if hovering() {
 	image_yscale = lerp(image_yscale, 1, 0.15)
 }
 
-// ADD WAVE SCRIPT 

@@ -10,6 +10,6 @@ grav = 5
 shootcount = 0
 shoots = 0
 maxshoots =2 
-pd = 1 // pd = playerdir 1 = right -1 = left
+pd = 1 
 dead = false
 depth = -3000

@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_ts",
   "bboxMode":0,
-  "bbox_bottom":47,
+  "bbox_bottom":227,
   "bbox_left":0,
-  "bbox_right":56,
+  "bbox_right":221,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -14,9 +14,9 @@
   "frames":[
     {"$GMSpriteFrame":"v1","%Name":"d1a7ec5e-393d-4b09-8bdb-75dc0487d712","name":"d1a7ec5e-393d-4b09-8bdb-75dc0487d712","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
-  "gridX":0,
-  "gridY":0,
-  "height":128,
+  "gridX":16,
+  "gridY":16,
+  "height":256,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"bd6147e5-25cc-4498-ac0b-aba412e0fc88","blendMode":0,"displayName":"default","isLocked":false,"name":"bd6147e5-25cc-4498-ac0b-aba412e0fc88","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":128,
+  "width":256,
 }

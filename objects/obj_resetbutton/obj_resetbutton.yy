@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_resumebutton",
-    "path":"sprites/spr_resumebutton/spr_resumebutton.yy",
+    "name":"spr_resetbutton",
+    "path":"sprites/spr_resetbutton/spr_resetbutton.yy",
   },
   "spriteMaskId":null,
   "visible":true,
