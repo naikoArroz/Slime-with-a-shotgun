@@ -58,7 +58,9 @@ if instance_exists(obj_shootcountdivide)
 
 xspd = ((_right - _left) * spd) + ( impx / 1.5 )
 yspd = (impy/1.2) + grav
-
+if ts {
+	xspd = 0
+}
 if place_meeting(x + xspd, y, obj_wall)
 {
 	while (!place_meeting(x + sign(xspd), y, obj_wall)	)

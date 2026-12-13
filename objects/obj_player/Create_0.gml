@@ -11,5 +11,6 @@ shootcount = 0
 shoots = 0
 maxshoots =2 
 pd = 1 
+ts = false
 dead = false
 depth = -3000
