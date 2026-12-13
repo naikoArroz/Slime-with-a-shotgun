@@ -30,8 +30,13 @@ var _w = camera_get_view_width(_cam)
 var _h = camera_get_view_height(_cam)
 
 x = (_x + (_w/2)) 
-y = (_y + (_h/2)) + 60
-
+if global.pause
+{
+	y = (_y + (_h/2)) + 60
+}
+if global.gameover {
+	y = (_y + (_h/2)) - 20	
+}
 
 
 y = wave(y+3, y-3, 4)
