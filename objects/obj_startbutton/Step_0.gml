@@ -1,3 +1,5 @@
+y = wave(y-0.2, y+0.2, 4)
+
 if hovering() {
 	
 	if mouse_check_button(mb_left)
@@ -10,7 +12,7 @@ if hovering() {
 		image_yscale = lerp(image_yscale, 1.15, 0.1)
 		
 	}
-	if mouse_check_button_released(mb_left)
+	if mouse_check_button_released(mb_left) && !instance_exists(obj_transition)
 	{
 		var _tr = instance_create_depth(x,y, depth-999, obj_transition)
 		_tr.trm = rm

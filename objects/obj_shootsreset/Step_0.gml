@@ -1,3 +1,5 @@
+if global.pause exit;
+
 y = wave(ystart-8, ystart+8, 4)
 
 if instance_exists(obj_player)

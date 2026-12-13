@@ -1,3 +1,9 @@
+if global.pause { 
+	image_speed = 0
+	exit;
+}else{
+	image_speed = 1	
+}
 var _right = keyboard_check(vk_right) or keyboard_check(ord("D"))
 var _left = keyboard_check(vk_left) or keyboard_check(ord("A"))
 
@@ -16,13 +22,15 @@ if force > maxforce {
 	force = maxforce	
 }
 var _ph = obj_particlehandler
-if mouse_check_button_pressed(mb_left) && shoots < maxshoots
+var _offset = lengthdir_x(24, _dir)
+var _offsety = lengthdir_y(12, _dir) - 8
+if mouse_check_button_pressed(mb_left) && shoots < maxshoots && shoots != 1.5
 {
 	screenshake(3)
-	burst(x,y, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 2, 1)
+	burst(x+_offset,y+_offsety, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 2, 1)
 	shoots++
 	shootcount++
-	var _shot = instance_create_depth(x,y, depth, obj_bullet)
+	var _shot = instance_create_depth(x+_offset,y+_offsety, depth, obj_bullet)
 	_shot.dir = _dir
 	_shot.spd = 4 + ( 2 * (shootcount * 0.1))
 	impy -= lengthdir_y(force, _dir)
@@ -30,12 +38,12 @@ if mouse_check_button_pressed(mb_left) && shoots < maxshoots
 }
 if mouse_check_button_pressed(mb_right) && shoots < maxshoots
 {
-	burst(x,y, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 1, 1)
+	burst(x+_offset,y+_offsety, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 1, 0)
 	shoots += 0.5
 	shootcount++
-	var _shot = instance_create_depth(x,y,depth,obj_bullet)
+	var _shot = instance_create_depth(x+_offset,y+_offsety,depth,obj_bullet)
 	_shot.dir = _dir
-	_shot.spd = 4 + (1.5 * ( shootcount * 0.1))
+	_shot.spd = 4 + ( shootcount * 0.1)
 	impy -= lengthdir_y(force/2, _dir)
 	impx -= lengthdir_x(force/2, _dir)
 }
@@ -104,7 +112,7 @@ if instance_exists(obj_kilwall)
 	} 
 }
 if dead {
-	createanimatedvfx(spr_player_death,x,y)
+	createanimatedvfx(spr_player_death,x,y, 1, 1, 0, 1, depth-1, true)
 	screenshake(6)
 	burst(x,y,8,  obj_particlehandler.pDeath,  obj_particlehandler.pDeath, obj_particlehandler.eDeath)
 	instance_destroy(self)	

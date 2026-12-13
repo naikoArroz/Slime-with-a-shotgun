@@ -60,3 +60,28 @@ if instance_exists(obj_player){
 	maxforce = obj_player.maxforce
 	force = obj_player.force
 }
+
+var _esc = keyboard_check_pressed(vk_escape)
+if _esc && !instance_exists(obj_transition) {
+	
+	global.pause = !global.pause
+	
+}
+
+if !instance_exists(obj_player)
+{
+	global.gameover = true
+}else{
+	if obj_player.dead {
+		global.gameover = true	
+	}else{
+		global.gameover = false
+	}
+}
+layer_set_visible("gameover", global.gameover)
+layer_set_visible("pause", global.pause)	
+if !global.pause && !global.gameover{
+	layer_set_visible("mask", false)	
+}else{
+	layer_set_visible("mask", true)	
+}
