@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"savefuncs",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"savefuncs",
+  "parent":{
+    "name":"jamegam",
+    "path":"jamegam.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

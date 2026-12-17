@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"bulletscreate",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"bulletscreate",
+  "parent":{
+    "name":"jamegam",
+    "path":"jamegam.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

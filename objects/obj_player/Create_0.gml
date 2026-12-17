@@ -14,3 +14,11 @@ pd = 1
 ts = false
 dead = false
 depth = -3000
+
+ownedbullets = [
+
+    global.bullet_types[0]
+
+]
+
+selectedbullet = ownedbullets[0]

@@ -16,7 +16,17 @@ if _dir > 90 && _dir < 270{
 }
 image_xscale = pd
 
-force = inforce  + (inforce * (shootcount * 0.125))
+if place_meeting(x, y+1, obj_wallslowing)
+{
+
+	spd = 2
+
+}else{
+
+	spd = 4
+
+}
+force = (inforce  + (inforce * (shootcount * 0.125))) * selectedbullet.knockback
 
 if force > maxforce {
 	force = maxforce	
@@ -87,6 +97,7 @@ if place_meeting(x, y + yspd, obj_wall)
 }else{
 	onair = true	
 }
+
 y += yspd
 if onair {
 	if yspd > 0
