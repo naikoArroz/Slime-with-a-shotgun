@@ -67,3 +67,9 @@ function screenshake(_amt)
 		yshakeamount = _amt
 	}	
 }
+
+function give_achievement(numberach){
+
+	global.achievements[numberach] = true
+
+}

@@ -1,0 +1,9 @@
+active = false
+player_alive = true
+xspd = 0
+yspd = 0
+force = 0
+projectiles_existing = 0
+px = 0
+py = 0
+selected_bullet = "normal"

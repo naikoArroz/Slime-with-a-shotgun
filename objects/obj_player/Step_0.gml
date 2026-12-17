@@ -36,6 +36,7 @@ var _offset = lengthdir_x(24, _dir)
 var _offsety = lengthdir_y(12, _dir) - 8
 if mouse_check_button_pressed(mb_left) && shoots < maxshoots && shoots != 1.5
 {
+	global.stats.shoots_fired += 1
 	screenshake(3)
 	burst(x+_offset,y+_offsety, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 2, 1)
 	shoots++
@@ -48,6 +49,7 @@ if mouse_check_button_pressed(mb_left) && shoots < maxshoots && shoots != 1.5
 }
 if mouse_check_button_pressed(mb_right) && shoots < maxshoots
 {
+	global.stats.shoots_fired += 1
 	burst(x+_offset,y+_offsety, 12, _ph.pSmoke, _ph.pSmoke, _ph.eSmoke, 1, 0)
 	shoots += 0.5
 	shootcount++
@@ -125,6 +127,7 @@ if instance_exists(obj_kilwall)
 	} 
 }
 if dead {
+	global.stats.deaths += 1
 	createanimatedvfx(spr_player_death,x,y, 1, 1, 0, 1, depth-1, true)
 	screenshake(6)
 	burst(x,y,8,  obj_particlehandler.pDeath,  obj_particlehandler.pDeath, obj_particlehandler.eDeath)

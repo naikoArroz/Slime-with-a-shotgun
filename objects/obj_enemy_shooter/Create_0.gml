@@ -1,0 +1,11 @@
+life = 3
+state = "normal" 
+spd = 2
+maxwalk = 60
+normaltimer = 0
+walktimer = 0
+side = 1
+xspd = 0
+maxnormal = 388
+maxsight = 512
+chase = false

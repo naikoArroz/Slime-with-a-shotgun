@@ -12,7 +12,7 @@ if _pm
 	
 	burst(x,y, 12, obj_particlehandler.pBul1, obj_particlehandler.pBul2, obj_particlehandler.eBul, 1, 0)
 	burst(x,y, 8, obj_particlehandler.pHit, obj_particlehandler.pHit, obj_particlehandler.eHit)
-	life--	
+	life -= _pm.damage	
 }
 var _front
 if instance_exists(obj_player){
@@ -38,7 +38,7 @@ if chase = true
 {
 	normaltimer = 0
 	walktimer = 0
-	state = "chase"	
+	state = "shoot"	
 }
 
 switch(state)
@@ -86,38 +86,16 @@ switch(state)
 	
 	break;
 	
-	case "chase": 
+	case "shoot": 
 	
 	
-		if instance_exists(obj_player) && abs(obj_player.x - x) > 8{
+		if instance_exists(obj_player){
+
+			var _dir = point_direction(x, y, obj_player.x, obj_player.y)
 			
-			sprite_index = spr_enemy_walk
-			xspd = spd * side
-			if (side == 1) {
-				_front = bbox_right + xspd + 8	
-			} else {
-				_front = bbox_left + xspd - 8	
-			}
-		
-				if place_meeting(x,y, obj_player)
-				{
-					obj_player.dead = true	
-				}
-		
-			maxsight = 256
-	
-			if place_meeting(_front, y+10, obj_wall) && !place_meeting(x+xspd, y, obj_wall)
-			{
-				x+= xspd 
-			}else{
-				xspd = 0
-			}
-			if !chase {
-				maxsight = 128
-				state = "normal"	
-			}
-		}else{
-			xspd = 0	
+			instance_create_depth(x,y, depth-1, obj_bullet_enemy)
+
+
 		}
 
 	break;
